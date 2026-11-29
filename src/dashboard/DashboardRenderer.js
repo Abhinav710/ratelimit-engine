@@ -35,7 +35,7 @@ const cyan    = (s) => `${C.cyan}${s}${C.reset}`
 const SPARK_CHARS = ' ▁▂▃▄▅▆▇█'
 
 function sparkline(values, width = 50) {
-  const slice = values.slice(-width)
+  const slice = values.slice(-800)
   const max   = Math.max(...slice, 1)
   return slice
     .map((v) => {
@@ -127,7 +127,7 @@ export class DashboardRenderer {
     lines.push('')
 
     // ── Sparkline panel ───────────────────────────────────────────
-    lines.push(boxTop('Sparkline — last 2s (200 buckets × 10ms)'))
+    lines.push(boxTop('Sparkline — last 8s (800 buckets × 10ms)'))
     lines.push(boxRow(cyan(sparkline(spark, W - 2))))
     lines.push(boxBot())
     lines.push('')
