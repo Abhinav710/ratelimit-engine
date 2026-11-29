@@ -1,0 +1,20 @@
+{
+  "name": "users-api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "start:unsafe": "node server-no-limit.js",
+    "start:safe": "node server-with-limit.js",
+    "dev:unsafe": "nodemon server-no-limit.js",
+    "dev:safe": "nodemon server-with-limit.js",
+    "attack": "node attack.js"
+  },
+  "dependencies": {
+    "ratelimit-engine": "^1.1.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
